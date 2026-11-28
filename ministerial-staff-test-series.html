@@ -379,7 +379,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Open Sans',sans-serif;ov
             <div class="pd-row"><div class="pd-ico"><svg width=16 height=16 fill=none stroke="var(--t3)" stroke-width=2 viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="pd-text"><div class="pd-lbl">Email</div><div class="pd-val" id="pd-em">—</div></div></div>
             <div class="pd-row"><div class="pd-ico"><svg width=16 height=16 fill=none stroke="var(--t3)" stroke-width=2 viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.4 3.18 2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div><div class="pd-text"><div class="pd-lbl">Mobile</div><div class="pd-val" id="pd-mob">—</div></div></div>
             <div class="pd-row"><div class="pd-ico"><svg width=16 height=16 fill=none stroke="var(--t3)" stroke-width=2 viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx=12 cy=10 r=3/></svg></div><div class="pd-text"><div class="pd-lbl">Region</div><div class="pd-val" id="pd-reg">—</div></div></div>
-            <div class="pd-row"><div class="pd-ico"><svg width=13 height=13 fill=none stroke="var(--t3)" stroke-width=2.5 viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="pd-text"><div class="pd-lbl">Plan</div><div class="pd-val" id="pd-plan-v">Free (1 Test)</div></div></div>
+            <div class="pd-row"><div class="pd-ico"><svg width=13 height=13 fill=none stroke="var(--t3)" stroke-width=2.5 viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="pd-text"><div class="pd-lbl">Plan</div><div class="pd-val" id="pd-plan-v">Free (8 Tests)</div></div></div>
           </div>
           <div class="pd-divider"></div>
           <div class="pd-ftr">
@@ -444,7 +444,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Open Sans',sans-serif;ov
   <div class="hero-inner">
     <div>
       <div class="hero-title"><span style="font-family:'Open Sans',sans-serif;font-weight:800;letter-spacing:.01em">MS</span> <em>Exam Dashboard</em></div>
-      <div class="hero-sub-text">Ministerial Staff — 4 Papers, 80 Objective MCQ Tests · DE Rules 2026</div>
+      <div class="hero-sub-text">Ministerial Staff — 4 Papers, 64 Objective MCQ Tests · DE Rules 2026</div>
     </div>
   </div>
 </section>
@@ -619,9 +619,9 @@ const UPI_ID='toppers11@axisbank';
 const UPI_NAME='Toppers11';
 
 const PLANS={
-  'single-ms':{label:'MS Single Paper',amount:355,desc:'All 20 tests for 1 subject · ₹355 / yr',requiresPaperSelect:true},
-  'combo-ms-p2p4':{label:'MS Paper II + IV Combo',amount:600,desc:'40 tests · Paper II & Paper IV together · ₹600 / yr — save ₹110',requiresPaperSelect:false,hidden:true},
-  'bunch-ms':{label:'MS Complete — All 4 Papers',amount:955,desc:'All 80 tests · ₹955 / Calendar Year · All 4 Papers — save ₹465',best:true,requiresPaperSelect:false}
+  'single-ms':{label:'MS Single Paper',amount:355,desc:'All 16 tests for 1 subject · ₹355 / yr',requiresPaperSelect:true},
+  'combo-ms-p2p4':{label:'MS Paper II + IV Combo',amount:600,desc:'32 tests · Paper II & Paper IV together · ₹600 / yr — save ₹110',requiresPaperSelect:false,hidden:true},
+  'bunch-ms':{label:'MS Complete — All 4 Papers',amount:955,desc:'All 64 tests · ₹955 / Calendar Year · All 4 Papers — save ₹465',best:true,requiresPaperSelect:false}
 };
 
 const BUNCH_LABEL='All 4 Papers (Complete Bunch)';
@@ -649,11 +649,6 @@ const PAPERS=[
     {id:'ms_paper1_test13',lbl:'Series 13',title:'IT Law & Taxpayer Services — Series 13',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper1_test14',lbl:'Series 14',title:'IT Law & Taxpayer Services — Series 14',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper1_test15',lbl:'Series 15',title:'IT Law & Taxpayer Services — Series 15',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper1_test16',lbl:'Series 16',title:'IT Law & Taxpayer Services — Series 16',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper1_test17',lbl:'Series 17',title:'IT Law & Taxpayer Services — Series 17',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper1_test18',lbl:'Series 18',title:'IT Law & Taxpayer Services — Series 18',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper1_test19',lbl:'Series 19',title:'IT Law & Taxpayer Services — Series 19',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper1_test20',lbl:'Series 20',title:'IT Law & Taxpayer Services — Series 20',free:false,pyq:false,qs:100,mins:120},
   ]},
   {key:'p2',name:'Income Tax Computation',hasFree:true,comingSoon:false,topics:'Computation under all heads of income, Set-off & carry forward, Exemptions & deductions, Advance tax, TDS, Self-assessment tax, Tax for individual/firm/company, Interests, Depreciation (SLM & WDV), Demand/Refund on OGE/rectification orders.',type:'Objective MCQ',marks:100,tests:[
     {id:'ms-p2-pyq26',lbl:'PYQ 2026',title:'MS Paper 2 - Previous Years questions of 2026',free:true,pyq:true,table:'ms_paper2_2026_pyq',pdf:'MS-P2-2026.pdf',qs:100,mins:120},
@@ -672,11 +667,6 @@ const PAPERS=[
     {id:'ms_paper2_test13',lbl:'Series 13',title:'IT Computation — Series 13',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper2_test14',lbl:'Series 14',title:'IT Computation — Series 14',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper2_test15',lbl:'Series 15',title:'IT Computation — Series 15',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper2_test16',lbl:'Series 16',title:'IT Computation — Series 16',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper2_test17',lbl:'Series 17',title:'IT Computation — Series 17',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper2_test18',lbl:'Series 18',title:'IT Computation — Series 18',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper2_test19',lbl:'Series 19',title:'IT Computation — Series 19',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper2_test20',lbl:'Series 20',title:'IT Computation — Series 20',free:false,pyq:false,qs:100,mins:120},
   ]},
   {key:'p3',name:'Office Procedure (With Books)',hasFree:true,comingSoon:false,topics:'FR & SR (Pay, Leave, TA, Joining Time), CCS (CCA) Rules 1965, CCS Conduct Rules 1964, CCS Leave Rules 1972, CCS Pension Rules 2021, DFPR 2024, GFR 2017, Manual of Office Procedure Vol I-III, POSH Act 2013, RPwD Act 2016, GeM & Contract Management.',type:'Objective MCQ',marks:100,tests:[
     {id:'ms-p3-pyq26',lbl:'PYQ 2026',title:'MS Paper 3 - Previous Years questions of 2026',free:true,pyq:true,table:'ms_paper3_2026_pyq',pdf:'MS-P3-2026.pdf',qs:100,mins:120},
@@ -695,11 +685,6 @@ const PAPERS=[
     {id:'ms_paper3_test13',lbl:'Series 13',title:'Office Procedure — Series 13',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper3_test14',lbl:'Series 14',title:'Office Procedure — Series 14',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper3_test15',lbl:'Series 15',title:'Office Procedure — Series 15',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper3_test16',lbl:'Series 16',title:'Office Procedure — Series 16',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper3_test17',lbl:'Series 17',title:'Office Procedure — Series 17',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper3_test18',lbl:'Series 18',title:'Office Procedure — Series 18',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper3_test19',lbl:'Series 19',title:'Office Procedure — Series 19',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper3_test20',lbl:'Series 20',title:'Office Procedure — Series 20',free:false,pyq:false,qs:100,mins:120},
   ]},
   {key:'p4',name:'IT Applications & Operations',hasFree:true,topics:'ITBA modules (ITR processing, Rectification, Recovery, Audit, Faceless Appeal, OGE, Penalty, e-Nivaran, PAN/TAN, TDS, MIS Reports, Email & VC), HRMS in ITBA (user roles, access control), Insight Portal (data handling, e-verification, third-party reporting), ITD Information Security Policy 2020.',type:'Objective MCQ',marks:100,tests:[
     {id:'ms-p4-pyq26',lbl:'PYQ 2026',title:'MS Paper 4 - Previous Years questions of 2026',free:true,pyq:true,table:'ms_paper4_2026_pyq',pdf:'MS-P4-2026.mht',qs:100,mins:120},
@@ -718,11 +703,6 @@ const PAPERS=[
     {id:'ms_paper4_test13',lbl:'Series 13',title:'IT Applications & Operations — Series 13',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper4_test14',lbl:'Series 14',title:'IT Applications & Operations — Series 14',free:false,pyq:false,qs:100,mins:120},
     {id:'ms_paper4_test15',lbl:'Series 15',title:'IT Applications & Operations — Series 15',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper4_test16',lbl:'Series 16',title:'IT Applications & Operations — Series 16',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper4_test17',lbl:'Series 17',title:'IT Applications & Operations — Series 17',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper4_test18',lbl:'Series 18',title:'IT Applications & Operations — Series 18',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper4_test19',lbl:'Series 19',title:'IT Applications & Operations — Series 19',free:false,pyq:false,qs:100,mins:120},
-    {id:'ms_paper4_test20',lbl:'Series 20',title:'IT Applications & Operations — Series 20',free:false,pyq:false,qs:100,mins:120},
   ]},
 ];
 
@@ -897,7 +877,7 @@ function buildCards(p,i){
     <div class="bundle-sub">${p.tests.length} Tests · ${p.tests.filter(t=>t.pyq).length} Free PYQ + ${p.tests.filter(t=>!t.pyq).length} AI-Crafted Series · ${p.marks} Marks · ${p.type}</div>
     <div class="bundle-papers">
       <div class="bp"><svg viewBox="0 0 24 24" fill=none height=11 stroke=rgba(255,255,255,.65) stroke-width=2 width=11><path d="M5 13l4 4L19 7"/></svg>1 Previous Year Question (PYQ) Test — 2026 · <strong style="color:#3ef0bc">FREE, unlimited attempts</strong></div>
-      <div class="bp"><svg viewBox="0 0 24 24" fill=none height=11 stroke=rgba(255,255,255,.65) stroke-width=2 width=11><path d="M5 13l4 4L19 7"/></svg>20 AI-Leveled Series Tests (Series 01–20)</div>
+      <div class="bp"><svg viewBox="0 0 24 24" fill=none height=11 stroke=rgba(255,255,255,.65) stroke-width=2 width=11><path d="M5 13l4 4L19 7"/></svg>15 AI-Leveled Series Tests (Series 01–15)</div>
       <div class="bp"><svg viewBox="0 0 24 24" fill=none height=11 stroke=rgba(255,255,255,.65) stroke-width=2 width=11><path d="M5 13l4 4L19 7"/></svg>Topics: ${p.topics.substring(0,80)}…</div>
       <div class="bp"><svg viewBox="0 0 24 24" fill=none height=11 stroke=rgba(255,255,255,.65) stroke-width=2 width=11><path d="M5 13l4 4L19 7"/></svg>${p.type === "Subjective" ? "Subjective — model answers provided" : "Objective MCQ · 1/8 negative marking"}</div>
     </div>
@@ -975,7 +955,7 @@ function buildCards(p,i){
 
 /* ── Live checks ──
    A test card stays "Coming soon" until its Supabase table exists and the website can read
-   at least one question from it. PYQ tests check their own table; each paper's 20 series
+   at least one question from it. PYQ tests check their own table; each paper's 15 series
    tests check that paper's ms_paperN_test01 table. Cards switch on automatically. */
 async function checkTestAvailability(){
   const groups=[];
@@ -1436,7 +1416,7 @@ function populateProfile(user,users){
   setText('pd-mob',s.mobile?'+91 '+s.mobile:'Not provided');setText('pd-reg',s.region||'Not selected');
   const unlockedCount=user.bunchUnlocked?PAPERS.length:(user.unlockedPapers||[]).length;
   const hasAnyAccess=user.bunchUnlocked||unlockedCount>0;
-  const planLabel=user.bunchUnlocked?'All 4 Papers (Premium)':unlockedCount>0?`${unlockedCount} Paper${unlockedCount>1?'s':''} Unlocked`:'Free (1 Test)';
+  const planLabel=user.bunchUnlocked?'All 4 Papers (Premium)':unlockedCount>0?`${unlockedCount} Paper${unlockedCount>1?'s':''} Unlocked`:'Free (8 Tests)';
   setText('pd-plan-v',planLabel);setText('pd-plan-badge-txt',hasAnyAccess?'Premium':'Free Plan');
 }
 
